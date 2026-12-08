@@ -1,0 +1,375 @@
+
+/* =========================
+   01 — GLOBAL SETTINGS
+========================= */
+
+:root {
+    --background: #faf9f6;
+    --text: #242424;
+    --secondary: #73736e;
+    --border: #deddd8;
+    --accent: #4e7262;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px;
+
+    line-height: 1.7;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   02 — PROFILE
+========================= */
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 32px 0 48px;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-photo {
+    width: 140px;
+    height: 140px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+}
+
+.profile h1 {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: -2px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin-top: 8px;
+    color: var(--secondary);
+    font-size: 16px;
+}
+
+.bio {
+    margin-top: 12px;
+    max-width: 420px;
+
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+
+/* =========================
+   03 — NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 24px;
+    margin-top: 24px;
+}
+
+nav a {
+    font-size: 14px;
+
+    text-decoration: underline;
+    text-underline-offset: 4px;
+
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+
+/* =========================
+   04 — SECTION LAYOUT
+========================= */
+
+section {
+    padding: 36px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+section h2 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.section-heading span {
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+
+/* =========================
+   05 — ACHIEVEMENTS
+========================= */
+
+.year-group {
+    margin-top: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.year-group:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.year-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.year-heading h3 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.year-heading span {
+    font-size: 13px;
+    color: var(--secondary);
+}
+
+.achievement-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.achievement {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.achievement-name {
+    font-size: 14px;
+    flex: 1;
+    min-width: 160px;
+}
+
+
+/* =========================
+   06 — AWARD LABELS
+========================= */
+
+.award {
+    display: inline-block;
+    width: fit-content;
+
+    padding: 3px 8px;
+    border-radius: 4px;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.gold {
+    background: #f0e7cd;
+    color: #8e6c27;
+}
+
+.silver {
+    background: #e7e8e9;
+    color: #686e77;
+}
+
+.bronze {
+    background: #efdfd3;
+    color: #925b35;
+}
+
+.finalist {
+    background: #e2eae4;
+    color: #4e7262;
+}
+
+.champion {
+    background: #e3e5f0;
+    color: #4d557f;
+}
+
+.certificate {
+    color: var(--secondary);
+    font-size: 12px;
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.certificate:hover {
+    color: var(--text);
+}
+
+
+/* =========================
+   07 — PROJECTS & GITHUB
+========================= */
+
+.project-description {
+    margin-top: 12px;
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+.github-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 20px;
+    padding: 18px 20px;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.github-card:hover {
+    background: #f0efea;
+    border-color: var(--secondary);
+}
+
+.github-card h3 {
+    font-size: 16px;
+}
+
+.github-card p {
+    font-size: 13px;
+    color: var(--secondary);
+}
+
+.arrow {
+    font-size: 22px;
+    color: var(--secondary);
+}
+
+
+/* =========================
+   08 — FOOTER
+========================= */
+
+footer {
+    padding: 32px 0 0;
+    text-align: center;
+
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+
+/* =========================
+   09 — ACCESSIBILITY
+========================= */
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+
+/* =========================
+   10 — RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 24px 20px;
+    }
+
+    .profile {
+        padding: 24px 0 36px;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    section {
+        padding: 28px 0;
+    }
+
+    .achievement {
+        gap: 6px 8px;
+    }
+
+    .achievement-name {
+        font-size: 13px;
+    }
+
+    .year-heading h3 {
+        font-size: 23px;
+    }
+}
